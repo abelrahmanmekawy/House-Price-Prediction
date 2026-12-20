@@ -175,18 +175,30 @@ predicted price on the result page.
 
 ## Model metrics
 
-*(Fill in with your own run's numbers from notebook section 2.5 —
-`results_df` — after training on the full dataset.)*
+Evaluated on the held-out test set (notebook section 2.5, `results_df`).
+Errors are in Indian rupees (₹).
 
-| Model             | MAE | RMSE | R² |
-|-------------------|-----|------|----|
-| LinearRegression  |     |      |    |
-| Ridge             |     |      |    |
-| RandomForest      |     |      |    |
+| Model             | MAE         | RMSE        | R²    |
+|-------------------|-------------|-------------|-------|
+| LinearRegression  | 4,538,210   | 8,430,507   | 0.619 |
+| Ridge             | 4,537,930   | 8,430,367   | 0.619 |
+| RandomForest      | 1,304,822   | 5,423,144   | 0.842 |
+
+RandomForest performed best and is the model exported as `house_price.pkl`.
 
 ## Screenshots
 
-*(Add screenshots of the running form and result page here.)*
+**Empty form**
+
+![Empty form](docs/screenshots/form-empty.png)
+
+**Filled form**
+
+![Filled form](docs/screenshots/form-filled.png)
+
+**Predicted price**
+
+![Result page](docs/screenshots/result.png)
 
 ## Common pitfalls
 
