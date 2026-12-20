@@ -194,12 +194,12 @@ RandomForest performed best and is the model exported as `house_price.pkl`.
 
 
 **Filled form**
+<img width="1100" height="800" alt="2_filled_form" src="https://github.com/user-attachments/assets/b952e2a8-2364-4ef1-a12d-dd9794af0b17" />
 
-![Filled form](docs/screenshots/form-filled.png)
 
 **Predicted price**
+<img width="1100" height="800" alt="3_result" src="https://github.com/user-attachments/assets/b8f61d28-7d2f-4c8d-b543-73c5339d50e8" />
 
-![Result page](docs/screenshots/result.png)
 
 ## Common pitfalls
 
