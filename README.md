@@ -190,7 +190,7 @@ RandomForest performed best and is the model exported as `house_price.pkl`.
 
 **Empty form**
 
-![Empty form](docs/screenshots/form-empty.png)<img width="1100" height="800" alt="1_empty_form" src="https://github.com/user-attachments/assets/21b611a7-ca7d-4cb5-9261-0ed7dd67bf65" />
+<img width="1100" height="800" alt="1_empty_form" src="https://github.com/user-attachments/assets/21b611a7-ca7d-4cb5-9261-0ed7dd67bf65" />
 
 
 **Filled form**
