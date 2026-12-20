@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Env files
+.env
+
+# Logs
+*.log
+
+# Raw dataset (large, download instructions in README)
+notebooks/data/*.csv
+
+# OS
+.DS_Store
